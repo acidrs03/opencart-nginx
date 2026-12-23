@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+appdata/
+backups/
+*.tar.gz
+*.sql

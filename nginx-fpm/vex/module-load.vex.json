@@ -1,0 +1,247 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://hub.docker.com/r/acidrs/opencart-nginx#openvex-416ed3efad9f50e3-module-load",
+  "author": "acidrs",
+  "timestamp": "2026-12-23T21:41:05Z",
+  "version": 3,
+  "statements": [
+    {
+      "vulnerability": { "name": "CVE-2026-151128" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The linux/amd64 image retains Debian perl-base but does not ship Module::Load. A filesystem search found no Module/Load.pm and the default Perl interpreter could not load the module."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-151129" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The linux/amd64 image retains Debian perl-base but does not ship Module::Load. A filesystem search found no Module/Load.pm and the default Perl interpreter could not load the module."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-148636" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "A filesystem search and an import with the default Perl interpreter confirmed that CPAN::Meta::YAML is absent from the image."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-144714" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The image ships Kerberos client libraries, but a filesystem and package check confirmed that the affected Kerberos KDC server (krb5kdc) is absent."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-137717" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The image ships Kerberos client libraries, but a filesystem and package check confirmed that the affected Kerberos KDC server (krb5kdc) is absent."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-144716" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The image ships Kerberos client libraries, but a filesystem and package check confirmed that the affected Kerberos administration daemon (kadmind) is absent."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-138338" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The image ships Kerberos client libraries, but a filesystem and package check confirmed that the affected Kerberos KDC server (krb5kdc) is absent."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-131918" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The image ships Kerberos client libraries, but a filesystem and package check confirmed that the affected Kerberos KDC server (krb5kdc) is absent."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-131917" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The image ships Kerberos client libraries, but a filesystem and package check confirmed that the affected Kerberos administration daemon (kadmind) is absent."
+    },
+    {
+      "vulnerability": { "name": "CVE-2018-5709" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "component_not_present",
+      "impact_statement": "The Kerberos database utility kdb5_util and its server package are absent. The client libraries do not provide the affected database dump command."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-141135" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The shipped Nginx configuration listens only on plain HTTP port 80. It does not enable QUIC, HTTP/3, or OCSP."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-141133" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The shipped configuration uses the literal root /var/www/html and does not configure alias or a variable-derived document root."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-141132" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The shipped FastCGI configuration does not enable underscores_in_headers. Nginx defaults that setting to off."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-141128" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The shipped Nginx configuration listens only on plain HTTP port 80, so no Nginx TLS handshake occurs inside the image. TLS at an external proxy is outside this assessment."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-137663" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The shipped configuration has no directives that issue subrequests, including SSI, mirror, auth_request, and addition. The OpenCart SEO rewrite performs an internal redirect."
+    },
+    {
+      "vulnerability": { "name": "CVE-2026-141138" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The shipped Nginx configuration does not enable the mp4 directive. MP4 files are served as ordinary static files."
+    },
+    {
+      "vulnerability": { "name": "CVE-2013-0337" },
+      "products": [
+        {
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "subcomponents": [
+            { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The shipped access and error logs are routed to stdout and stderr. Both configured paths are symlinks to process streams, so the image does not create the affected world-readable regular log files."
+    }
+  ]
+}

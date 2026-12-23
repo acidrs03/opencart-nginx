@@ -1,0 +1,83 @@
+name: Publish OpenCart image
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Test only, push a candidate for review, or publish to single-trixie
+        type: choice
+        options:
+          - test
+          - candidate
+          - publish
+        default: test
+
+permissions:
+  contents: read
+
+concurrency: opencart-dockerhub-release
+
+env:
+  IMAGE: acidrs/opencart-nginx
+  PLATFORM: linux/amd64
+
+jobs:
+  build:
+    if: github.repository == 'acidrs03/opencart-nginx' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: dockerhub
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Sign in to Docker Hub
+        if: inputs.mode != 'test'
+        env:
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          if [[ -z "$DOCKERHUB_TOKEN" ]]; then
+            echo 'Set the DOCKERHUB_TOKEN secret in the dockerhub environment.' >&2
+            exit 1
+          fi
+          printf '%s' "$DOCKERHUB_TOKEN" | docker login --username acidrs --password-stdin
+
+      - name: Build the image
+        id: build
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          docker buildx create --driver docker-container --use
+          tag="$IMAGE:build-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          args=(--pull --no-cache --platform "$PLATFORM" --tag "$tag")
+          args+=(--label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY")
+          args+=(--label "org.opencontainers.image.revision=$GITHUB_SHA")
+          if [[ "$MODE" == test ]]; then
+            docker buildx build "${args[@]}" --load nginx-fpm
+            echo "reference=$tag" >> "$GITHUB_OUTPUT"
+          else
+            metadata="$RUNNER_TEMP/build-metadata.json"
+            docker buildx build "${args[@]}" --sbom=true --provenance=mode=max \
+              --metadata-file "$metadata" --push nginx-fpm
+            digest=$(jq -er '."containerimage.digest" | select(test("^sha256:[a-f0-9]{64}$"))' "$metadata")
+            reference="$IMAGE@$digest"
+            docker pull --platform "$PLATFORM" "$reference"
+            echo "reference=$reference" >> "$GITHUB_OUTPUT"
+            printf 'Candidate tag: `%s`\n\nDigest: `%s`\n' "$tag" "$reference" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Test OpenCart startup
+        env:
+          TEST_IMAGE: ${{ steps.build.outputs.reference }}
+        run: bash .github/scripts/smoke-test.sh "$TEST_IMAGE"
+
+      - name: Promote the tested digest
+        if: inputs.mode == 'publish'
+        env:
+          TEST_IMAGE: ${{ steps.build.outputs.reference }}
+        run: |
+          docker buildx imagetools create --tag "$IMAGE:single-trixie" "$TEST_IMAGE"
+          published=$(docker buildx imagetools inspect "$IMAGE:single-trixie" --format '{{json .Manifest.Digest}}' | jq -er .)
+          test "$published" = "${TEST_IMAGE##*@}"
+          printf '\nPublished `%s:single-trixie` at `%s`.\n' "$IMAGE" "$published" >> "$GITHUB_STEP_SUMMARY"

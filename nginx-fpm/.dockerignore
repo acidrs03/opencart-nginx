@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!entrypoint.sh
+!run-services.sh
+!opencart.ini
+!opencart-fpm.conf
+!nginx.conf
