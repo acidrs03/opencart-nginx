@@ -1,15 +1,15 @@
 {
   "@context": "https://openvex.dev/ns/v0.2.0",
-  "@id": "https://hub.docker.com/r/acidrs/opencart-nginx#openvex-416ed3efad9f50e3-module-load",
+  "@id": "https://hub.docker.com/r/acidrs/opencart-nginx#openvex-174fd6978f4f2a2c-module-load",
   "author": "acidrs",
-  "timestamp": "2026-12-23T21:41:05Z",
-  "version": 3,
+  "timestamp": "2026-12-23T22:26:59Z",
+  "version": 4,
   "statements": [
     {
       "vulnerability": { "name": "CVE-2026-151128" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl" }
           ]
@@ -23,7 +23,7 @@
       "vulnerability": { "name": "CVE-2026-151129" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl" }
           ]
@@ -37,7 +37,7 @@
       "vulnerability": { "name": "CVE-2026-148636" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64&distro=debian-13.8&upstream=perl" }
           ]
@@ -51,7 +51,7 @@
       "vulnerability": { "name": "CVE-2026-144714" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
           ]
@@ -65,7 +65,7 @@
       "vulnerability": { "name": "CVE-2026-137717" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
           ]
@@ -79,7 +79,7 @@
       "vulnerability": { "name": "CVE-2026-144716" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
           ]
@@ -93,7 +93,7 @@
       "vulnerability": { "name": "CVE-2026-138338" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
           ]
@@ -107,7 +107,7 @@
       "vulnerability": { "name": "CVE-2026-131918" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
           ]
@@ -121,7 +121,7 @@
       "vulnerability": { "name": "CVE-2026-131917" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
           ]
@@ -135,7 +135,7 @@
       "vulnerability": { "name": "CVE-2018-5709" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2?arch=amd64&distro=debian-13.8&upstream=krb5" }
           ]
@@ -149,7 +149,7 @@
       "vulnerability": { "name": "CVE-2026-141135" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
           ]
@@ -163,7 +163,7 @@
       "vulnerability": { "name": "CVE-2026-141133" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
           ]
@@ -177,7 +177,7 @@
       "vulnerability": { "name": "CVE-2026-141132" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
           ]
@@ -191,7 +191,7 @@
       "vulnerability": { "name": "CVE-2026-141128" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
           ]
@@ -205,7 +205,7 @@
       "vulnerability": { "name": "CVE-2026-137663" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
           ]
@@ -219,7 +219,7 @@
       "vulnerability": { "name": "CVE-2026-141138" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
           ]
@@ -233,7 +233,7 @@
       "vulnerability": { "name": "CVE-2013-0337" },
       "products": [
         {
-          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:416ed3efad9f50e39f33c52dd0080b6cb43aaf6706c434b46b2e619d2b71b0b0",
+          "@id": "pkg:docker/acidrs/opencart-nginx@sha256:174fd6978f4f2a2cf930b164c9662e20b087d98e8a3a650cae4c56a5723b418d",
           "subcomponents": [
             { "@id": "pkg:deb/debian/nginx@1.26.3-3%2Bdeb13u12?arch=amd64&distro=debian-13.8" }
           ]
